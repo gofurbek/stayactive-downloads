@@ -36,6 +36,10 @@ Read the [setup guide](SETUP.md), [privacy notice](PRIVACY.md), [binary license 
 
 The Microsoft Store edition is being prepared and is not yet available. Features differ by edition.
 
+## Download statistics
+
+[See live EXE, ZIP and total download counts](https://gofurbek.github.io/stayactive-downloads/#statistics). Counts come from GitHub release assets, include repeats and verification downloads, and are not unique people or completed installs. Checksums and Android installs are excluded. The website does not track visitor counts.
+
 ## Questions, answered
 
 **Does this guarantee a green Teams or Slack status?** No. Windows activity and a session timer are not proof of messenger presence or attendance. Each service controls its own status.
