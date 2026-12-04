@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gofurbek.github.io/stayactive-downloads/sitemap.xml
